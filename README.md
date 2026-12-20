@@ -1,6 +1,6 @@
 # k-font-metrics
 
-K1293 · 字面尺寸统计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1293 · 字面尺寸统计 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 字体排印度量统计器，按上升部、下降部、行距与字距跟踪值精确计算行框高度与文本运行宽。
 
@@ -11,7 +11,7 @@ K1293 · 字面尺寸统计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import font_metrics;`：
 
 ```sh
-k add kense-labs/k-font-metrics --version "^0.1.0"
+k add kense-labs/k-font-metrics --version "^0.1.1"
 k lock
 k audit
 ```
