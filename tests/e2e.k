@@ -11,5 +11,8 @@ fn main() {
 
     let empty = font_metrics::measure_run(0, 8, 2, 12, 4, 2);
     assert(empty.ok && empty.width == 0 && empty.line_height == 18);
+    assert(font_metrics::metrics_diagnostic(0) == "ok");
+    assert(font_metrics::metrics_diagnostic(1) == "invalid_font_metrics");
+    assert(font_metrics::metrics_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
