@@ -1,0 +1,8 @@
+{
+  "scope": "字体排印度量统计器，按上升部、下降部、行距与字距跟踪值精确计算行框高度与文本运行宽。",
+  "domain": "字形数、步进宽、字距、上升/下降度量共 48 组排印度量验证。",
+  "mutant": [
+    "    let width = count * adv + (count - 1) * tracking;",
+    "    let width = count * adv;"
+  ]
+}
