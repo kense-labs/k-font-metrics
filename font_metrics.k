@@ -1,7 +1,7 @@
 namespace font_metrics;
 
 import std;
-import .internal.core;
+import .internal.font_metrics_core;
 
 struct RunMetrics {
     ok:          bool = false,
@@ -21,7 +21,7 @@ fn measure_run(count: i64, adv: i64, tracking: i64, ascent: i64, descent: i64, l
     if count < 0 || adv <= 0 || tracking < 0 || ascent <= 0 || descent < 0 || line_gap < 0 {
         return RunMetrics { ok: false, rc: 1, .. };
     }
-    let lh = core::line_box_height(ascent, descent, line_gap);
+    let lh = font_metrics_core::line_box_height(ascent, descent, line_gap);
     if count == 0 {
         return RunMetrics { ok: true, rc: 0, width: 0, line_height: lh, baseline: ascent };
     }
