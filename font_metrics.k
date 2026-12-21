@@ -11,13 +11,13 @@ struct RunMetrics {
     baseline:    i64  = 0,
 }
 
-fn metrics_diagnostic(rc: i64) -> const u8[:] {
+inline fn metrics_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_font_metrics"; }
     return "unknown_error";
 }
 
-fn measure_run(count: i64, adv: i64, tracking: i64, ascent: i64, descent: i64, line_gap: i64) -> RunMetrics {
+inline fn measure_run(count: i64, adv: i64, tracking: i64, ascent: i64, descent: i64, line_gap: i64) -> RunMetrics {
     if count < 0 || adv <= 0 || tracking < 0 || ascent <= 0 || descent < 0 || line_gap < 0 {
         return RunMetrics { ok: false, rc: 1, .. };
     }
